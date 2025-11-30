@@ -1,0 +1,23 @@
+@import 'react-datepicker/dist/react-datepicker.css';
+@import 'react-time-picker/dist/TimePicker.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom styles */
+@layer base {
+  body { @apply bg-navy-light text-white; }
+  h1,h2,h3,h4,h5,h6 { @apply font-bold uppercase tracking-wide; }
+}
+
+::-webkit-scrollbar {
+  width: 8px; height: 8px;
+}
+::-webkit-scrollbar-track { @apply bg-navy-light; }
+::-webkit-scrollbar-thumb { @apply bg-crimson/50 rounded-full hover:bg-crimson; }
+
+@layer components {
+  .button-hover { @apply transition-all duration-300 hover:scale-[0.98] active:scale-[0.96]; }
+  .input-base { @apply px-4 py-3 bg-navy-light border-2 border-crimson rounded-lg focus:ring-2 focus:ring-crimson text-white placeholder-gray-light; }
+}
